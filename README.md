@@ -116,4 +116,5 @@ gitfiti is released under [The MIT license (MIT)](http://opensource.org/licenses
 - [github-graffiti](https://github.com/mavrk/github-graffiti) a GUI editor with a bash script to allow custom designs on your commit map
 - [Paint GitHub](https://paintgithub.com/) is the most convenient way to paint your GitHub contribution graph!
 - [contribution-pixel-messages](https://github.com/abulvenz/contribution-pixel-messages) generates a date plan from an editable GUI
+- [TheCommitsBetterRepository](https://github.com/japNslow/TheCommitsBetterRepository) same energy, different target: 800+ empty commits and a bilingual manifesto arguing that commit count is the only quality metric
 - Seen something else? Submit a pull request or open an issue!
